@@ -1,0 +1,4 @@
+[
+  { "Name": "LAN PTZ", "Ip": "192.168.1.240" },
+  { "Name": "PIXY Wireless (Wi-Fi)", "Ip": "192.168.1.90", "Video": "PIXY Wi-Fi (direct)" }
+]

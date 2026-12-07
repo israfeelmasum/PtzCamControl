@@ -1,0 +1,6 @@
+﻿bin/
+obj/
+*.user
+.vs/
+config.bat
+node_modules
